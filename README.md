@@ -81,3 +81,23 @@ Stage implementation: [Grader.kt](src/Grader.kt)
 
     > 9087
     Grade: 1 bull(s) and 1 cow(s). The secret code is 9305.
+
+## Stage 3/7: Secret code
+
+In this stage, the program generates a pseudo-random number of a given
+length (the user input) with unique digits and prints it out. <br>If the length is greater than 10, the
+program should print a message containing the word Error. The secret code may contain
+any digits from 0 to 9 but only once. 
+
+Stage implementation: [SecretCode.kt](src/SecretCode.kt)
+
+**Example 1**
+
+    > 5
+    The random secret number is 48379.
+
+**Example 2**
+
+    > 4
+    The random secret number is 5213.
+
