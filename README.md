@@ -57,7 +57,7 @@ Example:
     Grade: 4 bulls.
     Congrats! The secret code is 9305.
 
-Stage 2/7: Grader
+## Stage 2/7: Grader
 
 The program now creates a
 4-digit secret code, and the player 
@@ -69,6 +69,8 @@ also correct, then it is a `bull`. After the player tries to guess the secret co
 For example, if the secret code is `9305`, then:<br>
 * The number `9305` contains `4 bulls and 0 cows` since all 4 digits are correct and their positions are correct as well. It's the only number that can contain 4 bulls, so it's also the secret code itself.
 * The numbers `3059`, `3590`, `5930`, `5039` contain `0 bulls and 4 cows` since all 4 digits are correct but their positions don't match the positions in the secret code.
+
+Stage implementation: [Grader.kt](src/Grader.kt)
 
 **Example 0:**
 
