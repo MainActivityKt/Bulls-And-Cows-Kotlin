@@ -22,7 +22,7 @@ If not, the game continues and the second player tries again.
 
 In this stage, our program simply prints out some predefined game logs.
 
-Stage implementation: [GameLog.kt](src/GameLog.kt)
+Stage implementation: [GameLog.kt](src/bullsandcows/GameLog.kt)
 
 Example:
 
@@ -70,7 +70,7 @@ For example, if the secret code is `9305`, then:<br>
 * The number `9305` contains `4 bulls and 0 cows` since all 4 digits are correct and their positions are correct as well. It's the only number that can contain 4 bulls, so it's also the secret code itself.
 * The numbers `3059`, `3590`, `5930`, `5039` contain `0 bulls and 4 cows` since all 4 digits are correct but their positions don't match the positions in the secret code.
 
-Stage implementation: [Grader.kt](src/Grader.kt)
+Stage implementation: [Grader.kt](src/bullsandcows/Grader.kt)
 
 **Example 0:**
 
@@ -89,7 +89,7 @@ length (the user input) with unique digits and prints it out. <br>If the length 
 program should print a message containing the word Error. The secret code may contain
 any digits from 0 to 9 but only once. 
 
-Stage implementation: [SecretCode.kt](src/SecretCode.kt)
+Stage implementation: [SecretCode.kt](src/bullsandcows/SecretCode.kt)
 
 **Example 1**
 
@@ -101,3 +101,29 @@ Stage implementation: [SecretCode.kt](src/SecretCode.kt)
     > 4
     The random secret number is 5213.
 
+## Stage 4/7: Game time!
+
+In this stage, the program:
+
+* Asks for the length of the secret code, and generate the code of given length.
+* Waits for the user input.
+* Grades the guessing attempt in bulls and cows.
+* If the secret code has been guessed, the program stops; otherwise, returns to the second step.
+
+Stage implementation: [GuessTheNumber.kt](src/bullsandcows/GuessTheNumber.kt)
+
+**Example:**
+
+    Please, enter the secret code's length:
+    > 4
+    Okay, let's start a game!
+    Turn 1:
+    > 1234
+    Grade: 1 bull and 1 cow
+    Turn 2:
+    > 7354
+    Grade: 2 bulls and 1 cow
+    Turn 3:
+    > 9374
+    Grade: 4 bulls
+    Congratulations! You guessed the secret code.

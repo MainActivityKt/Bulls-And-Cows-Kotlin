@@ -1,13 +1,20 @@
-import java.util.Stack
+package utils
 
-fun getRandomNumbersStack(): Stack<String> {
-    val result = Stack<String>()
-    System.nanoTime().toString().reversed().forEach {
-        if (it.toString() !in result) result.add(it.toString())
+import bullsandcows.SECRET_NUMBER
+import bullsandcows.getRandomNumbersStack
+
+data class Score(var cows: Int = 0, var bulls: Int = 0) {
+
+    override fun toString(): String {
+        val grade = when {
+            cows > 1 && bulls > 1 -> "$bulls bull(s) and $cows cow(s)"
+            cows > 1 -> "$cows cow(s)"
+            bulls > 1 -> "$bulls bull(s)"
+            else -> "None"
+        }
+        return "Grade: $grade. The secret code is $SECRET_NUMBER."
     }
-    return result
 }
-
 fun Int.isValid() = this in 0..9
 
 fun generateRandomNumber(length: Int): String {
@@ -27,13 +34,4 @@ fun generateRandomNumber(length: Int): String {
     }
     return secretNumber.joinToString("")
 
-}
-
-fun main() {
-    val length = readln().toInt()
-    if (length.isValid()) {
-        println(generateRandomNumber(length).toInt())
-    } else {
-        println("Error: can't generate a secret number with a length of $length because there aren't enough unique digits.")
-    }
 }

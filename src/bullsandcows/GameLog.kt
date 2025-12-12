@@ -1,4 +1,4 @@
-
+package bullsandcows
 private const val NEW_LINE = "\n"
 
 fun main() {
