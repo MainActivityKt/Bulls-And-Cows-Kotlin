@@ -57,5 +57,25 @@ Example:
     Grade: 4 bulls.
     Congrats! The secret code is 9305.
 
+Stage 2/7: Grader
 
+The program now creates a
+4-digit secret code, and the player 
+tries to guess it on the first try. The program gives a grade to evaluate how
+accurate the player was.<br>
+Just like before, a correctly guessed digit is a `cow`, and if its position is
+also correct, then it is a `bull`. After the player tries to guess the secret code, the program grades the attempt and finishes the execution.
 
+For example, if the secret code is `9305`, then:<br>
+* The number `9305` contains `4 bulls and 0 cows` since all 4 digits are correct and their positions are correct as well. It's the only number that can contain 4 bulls, so it's also the secret code itself.
+* The numbers `3059`, `3590`, `5930`, `5039` contain `0 bulls and 4 cows` since all 4 digits are correct but their positions don't match the positions in the secret code.
+
+**Example 0:**
+
+    > 1234
+    Grade: 1 cow(s). The secret code is 9305.
+
+**Example 1**
+
+    > 9087
+    Grade: 1 bull(s) and 1 cow(s). The secret code is 9305.
